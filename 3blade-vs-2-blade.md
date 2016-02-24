@@ -1,0 +1,1 @@
+My experimenting with two verse 3 bladed props, they required difference PID settings. This is where the oscillation comes from. The Three bladed requires less gain because they have more mass creating more gyroscopic forces.
